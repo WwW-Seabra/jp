@@ -1,5 +1,5 @@
-/* 离线缓存：装到主屏后即使没网也能用 */
-const CACHE = "nihongo-v3";
+﻿/* 离线缓存：装到主屏后即使没网也能用 */
+const CACHE = "nihongo-v5";
 const ASSETS = [
   "./",
   "./index.html",
@@ -40,3 +40,4 @@ self.addEventListener("fetch", (e) => {
     })
   );
 });
+

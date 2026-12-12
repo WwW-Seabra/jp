@@ -156,6 +156,59 @@
   .linkbtn:last-child { border-bottom: 0; }
   .linkbtn.danger { color: #dc2626; }
 
+  /* 学习路径 */
+  .path-title { font-size: 15px; color: #7b8aa3; font-weight: 600; margin: 22px 2px 10px; letter-spacing: .02em; }
+  .path { display: grid; gap: 10px; }
+  .stage {
+    display: flex; align-items: center; gap: 12px; width: 100%;
+    padding: 13px 14px; border-radius: 16px; text-align: left;
+    background: #fff; border: 1px solid #e8eef7; box-shadow: 0 2px 8px rgba(23, 34, 59, .04);
+  }
+  .stage .badge {
+    flex: 0 0 38px; height: 38px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 15px; font-weight: 600;
+    background: #eef2f8; color: #7b8aa3;
+  }
+  .stage.current { border-color: #bfe8cf; box-shadow: 0 4px 14px rgba(22, 163, 74, .12); }
+  .stage.current .badge { background: #16a34a; color: #fff; }
+  .stage.done .badge { background: #dcfce7; color: #16a34a; }
+  .stage.locked { opacity: .55; }
+  .stage .meta { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .stage .meta b { font-size: 16px; }
+  .stage .meta em { font-style: normal; font-size: 12px; color: #8b9ab0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .stage .pct { font-size: 12px; color: #8b9ab0; }
+
+  .hero-mini { background: rgba(255, 255, 255, .3); margin: 6px 0 4px; }
+  .hero-mini > div { background: #fff; }
+  .review {
+    margin-top: 12px; width: 100%; padding: 11px 14px; border-radius: 12px;
+    border: 0; background: rgba(255, 255, 255, .22); color: #fff; font-size: 14px;
+    backdrop-filter: blur(4px);
+  }
+
+  /* 教学卡 */
+  .teach { text-align: center; padding-top: 10px; }
+  .teach-tip { font-size: 13px; color: #8b9ab0; margin-bottom: 14px; }
+  .teach-card {
+    background: #fff; border-radius: 22px; padding: 34px 20px 26px;
+    border: 1px solid #e8eef7; box-shadow: 0 8px 24px rgba(23, 34, 59, .06);
+  }
+  .teach-jp { font-size: 46px; font-weight: 600; line-height: 1.25; letter-spacing: .02em; }
+  .teach-kana { font-size: 18px; color: #6b7a93; margin-top: 8px; }
+  .teach-roma { font-size: 14px; color: #9aa8bd; margin-top: 4px; letter-spacing: .04em; }
+  .teach-zh { font-size: 22px; margin-top: 18px; font-weight: 500; }
+  .teach-hint { font-size: 12px; color: #b6c1d2; margin-top: 16px; }
+
+  .speak-mini {
+    margin-top: 14px; padding: 9px 16px; font-size: 14px; border-radius: 12px;
+    border: 1px solid #d8e2ee; background: #fff; color: #2c5f9e;
+  }
+  .q-long { font-size: 30px; line-height: 1.4; }
+  .unlock {
+    display: inline-block; margin: 6px 0 4px; padding: 8px 14px; border-radius: 999px;
+    background: #dcfce7; color: #15803d; font-size: 14px;
+  }
+
   .summary { text-align: center; padding-top: 34px; }
   .summary .big { font-size: 60px; font-weight: 700; color: #16a34a; line-height: 1.1; }
   .muted { color: #7b8aa3; }
